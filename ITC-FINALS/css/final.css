@@ -1,0 +1,789 @@
+*
+{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: black;
+}
+body
+{
+    background-color: #F8F6F2;
+    
+}
+
+header{
+    display: flex;
+    height: 100px;
+    align-items: center;
+    background-color: #F8F6F2;
+    border-bottom: 1px solid #d3cdc5;
+    padding: 0 40px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+
+nav{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-button
+{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: color 0.3s, text-decoration 0.3s;
+    font-family: "IBM Plex Sans JP", sans-serif;
+    font-size: 18px;
+}
+.nav-button:hover
+{
+    color: #bd9762;
+    text-decoration: underline;
+}
+
+#logo {
+    height: 100px;
+    width: auto;
+    border-radius: 50%;
+    margin-right: 15px;
+    display: block;
+    transition: transform 0.25s ease;
+}
+
+#logo:hover {
+    transform: translateY(-4px);
+}
+
+
+#head-logo
+{
+    height: 50px;
+    width: auto;
+}
+
+.body-content
+{
+    padding: 20px;
+}
+
+.head-text
+{
+    font-size: 40px;
+    text-align: justify;
+    color: #3d3427;
+}
+.head-text span
+{
+    font-family: Georgia, serif;
+    font-weight: 600;
+}
+.body-text
+{
+    margin-bottom: 10px;
+    text-align: justify;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 300;
+}
+.round-text
+{
+    display: inline-block;
+    border-radius: 20px;
+    background-color: white;
+    padding: 15px;
+    font-size: 15px;
+    color: rgb(126, 97, 63);
+}
+.round-button 
+{
+    display: inline-block;
+    border-radius: 30px;
+    background-color: rgb(39, 39, 39);
+    padding: 15px;
+    color: white;
+    font-size: 15px;
+    transition:  background-color 0.3s ease;
+}
+
+.round-button:hover
+{
+    background-color: rgb(143, 116, 85);
+}
+
+.wrapper
+{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;   
+}
+
+section
+{
+    background-color: #E6E1DA; 
+    padding: 60px 0;
+    padding-top: 130px;
+}
+
+section p{
+    font-family: "Georgia", serif;
+    font-weight: 100;
+    padding: 5px;
+}
+span{
+    color: #4e473e;
+}
+
+#image-container
+{
+    overflow: hidden;
+}
+
+#room
+{
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+#room:hover
+{
+    transform: scale(1.05);
+}
+
+.about-section
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 60px;
+}
+
+.about-round
+{
+    width: 100px;
+    border-radius: 30px;
+    background-color:#3d3427;
+    padding: 20px;
+    font-size: 15px;
+    color: #f1f1f0;
+}
+.about-head
+{
+    font-family: Georgia, serif;
+    font-size: 80px;
+    color:#2c2c2c;
+}
+.head-info
+{
+    text-align: justify;
+    font-weight: lighter;
+}
+
+.ceo-box
+{
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+#title
+{
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+}
+#quote
+{
+    display: flex;
+    justify-content: center;
+}
+#ceo
+{
+    height: 100%;
+    width: auto;
+}
+
+.tips-section
+{
+    width: 100%;
+    background-color: #E6E1DA;
+}
+
+.tab-button:active
+{
+    background-color: #242a24;
+    color: wheat;
+}
+
+.design-head
+{
+    color: #7e5720;
+    font-size: 15px;
+}
+
+.design-main
+{
+    font-family: "Cormorant Garamond", "Georgia", serif;
+}
+
+.nav-pills .nav-link {
+    color: #313131;
+    background-color: transparent;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-pills .nav-link.active {
+    color: #FFFFFF;
+    background-color: #8B7765;
+}
+
+.tab-content
+{
+    background-color: #f8f6f2;
+    border-radius: 20px;
+    padding: 15px;
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.design-tips-room
+{
+    font-weight: lighter;
+}
+.design-room
+{
+    overflow: hidden;
+}
+.design-room-title
+{
+    font-family: "Cormorant Garamond", "Georgia", serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#care-card
+{
+    height: 215px;
+}
+
+#routine-card
+{
+    height: 150px;
+}
+footer
+{
+    background-color: #2c2c2c;
+    padding: 10px;
+}
+footer p
+{
+    color: #E6E1DA;
+    font-weight: lighter;
+    font-size: 13px;
+}
+.foot-head
+{
+    font-weight: bold;
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+.foot-top
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+.foot-bot
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.nav-footer
+{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-footer a
+{
+    text-decoration: none;
+    color: #d3cdc5;
+    font-weight: lighter;
+    transition: color 0.3s;
+}
+.nav-footer a:hover
+{
+    color: #bd9762;
+}
+
+/* Contact section */
+
+.contact-main
+{
+    background-color: #E6E1DA;
+    padding-top: 120px;
+    padding-bottom: 100px;
+}
+
+.contact-section
+{
+    font-weight: 400;
+    text-align: center;
+}
+
+
+.contact-text
+{
+    font-size: 18px;
+    color: #bd9762;
+}
+.conmain-text
+{
+    font-size: 50px;
+    font-family: "Cormorant Garamond", "Georgia", serif;
+    font-weight: bold;
+}
+
+.contact-card
+{
+    background-color: #F8F6F2;
+    padding: 15px;
+    min-height: 520px;
+}
+iframe
+{
+    border-radius: 10px;
+    
+}
+.info-loc
+{
+    font-size: 14px;
+}
+.phone-num
+{
+    text-decoration: none;
+}
+#direction-btn
+{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-color: #2c2c2c;
+    color: #d3cdc5;
+    border-radius: 50px;
+    padding: 20px;
+    transition: background-color 0.3s;
+}
+.bi-chevron-double-down
+{
+    color: #d3cdc5;
+}
+.contact-bot-info, .contact-icons
+{
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+
+#direction-btn:hover
+{
+    background-color: rgb(143, 116, 85);
+    color: white;
+}
+#book-cont
+{
+    font-family: "Cormorant Garamond", "Georgia", serif;
+    font-weight: 500;
+}
+
+textarea
+{
+    height: 100px;
+}
+#btn-inquiry
+{
+    border-radius: 20px;
+    background-color: #2c2c2c;
+    color: white;
+    width: 100%;
+    padding: 20px;
+    transition: background-color 0.3s;
+}
+#btn-inquiry:hover
+{
+    background-color: rgb(143, 116, 85);
+    color: white;
+}
+
+/* Product section */
+
+.product-main
+{
+    padding-top: 130px;
+    background-color: #E6E1DA;
+    padding-bottom: 80px;
+}
+
+#product-header
+{
+    font-size: 120px;
+    font-family: "Cormorant Garamond", "Georgia", serif;
+    font-weight: 900;
+    color: #524431;
+}
+#resetAll
+{
+    display: block;
+    border-radius: 50px;
+    background-color: #2c2c2c;
+    color: #F8F6F2;
+    padding: 13px;
+}
+#resetAll:hover
+{
+    background-color: rgb(143, 116, 85);
+    color: white;
+}
+label
+{
+    font-weight: bold;
+    color: #524431;
+}
+
+#room-card
+{
+    overflow: hidden;
+    
+}
+
+#room-card p
+{
+    font-family: "Cormorant Garamond", "Georgia", serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.card-body
+{
+    background-color: white;
+    padding: 10px;
+}
+
+.card-img-top
+{
+    height: 220px;
+}
+.card
+{
+    transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.card:hover
+{
+    border-color: #bd9762;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
+}
+
+.card-title
+{
+    font-family: "Cormorant Garamond", "Georgia", serif;
+    font-weight: bolder;
+}
+.btn-solid
+{
+    display: inline-block;
+    text-decoration: none;
+    background-color: #2c2c2c;
+    color: #f8f0e8;
+    border-radius: 50px;
+    padding: 8px 18px;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: background-color 0.3s;
+}
+.btn-solid:hover
+{
+    background-color: #bd9762;
+}
+
+.card-body .row
+{
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-body .row > div
+{
+    width: auto;
+}
+
+
+
+@media (max-width: 768px)
+{
+    
+    header
+    {
+        height: auto;
+        flex-wrap: wrap;
+        row-gap: 4px;
+        padding: 8px 16px;
+    }
+
+    .logo-container
+    {
+        order: 1;
+    }
+
+    .icons
+    {
+        order: 2;
+        flex: 0 0 auto;
+        font-size: 22px;
+    }
+
+    nav
+    {
+        order: 3;
+        flex: 0 0 100%;
+        flex-wrap: wrap;
+        gap: 4px 16px;
+    }
+
+    .nav-button
+    {
+        font-size: 15px;
+    }
+
+    #logo
+    {
+        height: 48px;
+        margin-right: 10px;
+    }
+
+    #head-logo
+    {
+        height: 32px;
+    }
+
+    .logo-container p
+    {
+        margin: 0;
+        font-size: 14px;
+    }
+
+   
+    .foot-top
+    {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .nav-footer
+    {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 4px 20px;
+    }
+
+    .foot-bot
+    {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+}
+
+
+@media (max-width: 400px)
+{
+    .nav-button
+    {
+        font-size: 14px;
+    }
+
+    nav
+    {
+        column-gap: 12px;
+    }
+}
+
+/* Budget Section*/
+.budget-main 
+{ 
+    padding: 65px 0 85px; 
+    padding-top: 100px;
+    min-height: 65vh; 
+}
+.budget-wrap 
+{ 
+    max-width: 1050px; 
+    margin: auto; 
+}
+.budget-heading 
+{ 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: clamp(2.5rem, 5vw, 4rem); 
+    margin-bottom: 8px; 
+}
+.budget-subtitle 
+{ 
+    color: #777; 
+    margin-bottom: 35px; 
+}
+.budget-panel 
+{ 
+    background: #fff; 
+    border: 1px solid #e8e4de; 
+    border-radius: 18px; 
+    padding: 28px; 
+    height: 100%; 
+}
+.budget-panel h2 
+{ 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 2rem; 
+    margin-bottom: 20px; 
+}
+.budget-input 
+{
+    padding: 13px 15px; 
+    border: 1px solid #d9d3ca;
+    border-radius: 9px; 
+}
+.budget-summary 
+{ 
+    background: #f6f4f0; 
+    border-radius: 14px; 
+    padding: 22px; 
+    margin-top: 22px; 
+}
+.summary-label 
+{ 
+    color: #777; 
+    font-size: .9rem; 
+    margin-bottom: 5px; 
+}
+.summary-value 
+{ 
+    font-size: 1.55rem; 
+    font-weight: 600; 
+    margin: 0; 
+}
+.cart-row 
+{ 
+    display: flex; 
+    justify-content: space-between; 
+    gap: 15px; 
+    padding: 15px 0; 
+    border-bottom: 1px solid #eee; 
+}
+.cart-row:last-child 
+{ 
+    border-bottom: 0; 
+}
+.cart-name 
+{ 
+    font-weight: 500; 
+    margin-bottom: 3px; 
+}
+.cart-price 
+{ 
+    color: #777; 
+    font-size: .9rem; 
+}
+.quantity-controls 
+{ 
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    margin-top: 8px; 
+}
+.quantity-controls button, .remove-btn 
+{ 
+    border: 1px solid #ddd; 
+    background: white; 
+    border-radius: 6px; 
+    padding: 2px 9px; 
+}
+.remove-btn 
+{ 
+    color: #9a4b43; 
+}
+.status-message 
+{ 
+    border-radius: 10px; 
+    padding: 14px 16px; 
+    margin-top: 18px; 
+}
+.status-ok 
+{ 
+    background: #eaf3eb; 
+    color: #315c39; 
+}
+.status-over 
+{ 
+    background: #f8eae7; 
+    color: #8b3930; 
+}
+.status-neutral 
+{ 
+    background: #f1efeb; 
+    color: #555; 
+}
+.empty-cart 
+{ 
+    text-align: center; 
+    padding: 35px 10px; 
+    color: #777; 
+}
+.empty-cart i 
+{ 
+    font-size: 2.5rem; 
+    display: block; 
+    margin-bottom: 12px; 
+}
+.budget-actions 
+{ 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+    margin-top: 20px; }
+
+.budget-actions button, .budget-actions a 
+{ 
+    border-radius: 8px; 
+    padding: 11px 18px; 
+    text-decoration: none; 
+}
+.btn-haven 
+{ 
+    background: #343b34; 
+    color: white;
+    border: 1px solid #343b34; 
+}
+.btn-haven:hover 
+{ 
+    background: #242a24; 
+    color: white; 
+}
+.btn-outline-haven 
+{ 
+    background: transparent;
+    color: #343b34; 
+    border: 1px solid #343b34; 
+}
+@media (max-width: 576px) 
+{ .budget-panel 
+    { 
+        padding: 20px; 
+    } 
+}
