@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset = "utf-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale= 1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/final.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP&display=swap" rel="stylesheet">
+    <title>Haven | Product Page</title>
+</head>
+<body>
+    <header class="fixed-top d-flex align-items-center bg-body border-bottom px-3 px-md-5">
+        <div class="col d-flex align-items-center">
+            <a href="index.html"><img src="images/logo.png" id="logo" class="rounded-circle d-block me-3" alt="Haven logo"></a>
+            <p class="brand-name fs-3 m-0">HAVEN</p>
+        </div>
+
+        <nav class="d-flex justify-content-center align-items-center gap-5">
+            <a href="index.html" class="nav-button fw-bold text-nowrap">Home</a>
+            <a href="product.html" class="nav-button fw-bold text-nowrap">Products</a>
+            <a href="budget.html" class="nav-button fw-bold text-nowrap">Budget</a>
+            <a href="contact.html" class="nav-button fw-bold text-nowrap">Contact</a>
+        </nav>
+
+        <div class="col d-none d-md-block"></div>
+    </header>
+
+    <div class="product-main">
+        <div class="wrapper">
+            <div class="container">
+            <p id= "product-header" class="text-center">Products</p>
+                <div class="row">
+                    <div class="col-md-6 mb-5">
+                        <div id = "room-card" class="card h-100 rounded-4">
+                            <img src="images/bedroom.webp" alt="Bedroom">
+                            <div class="card-body">
+                                <p>Bedroom</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-5">
+                        <div id = "room-card" class="card h-100 rounded-4">
+                            <img src="images/living room.webp" alt="Bedroom">
+                            <div class="card-body">
+                                <p>Living Room</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-5">
+                        <div id = "room-card" class="card h-100 rounded-4">
+                            <img src="images/kicthen.webp" alt="Bedroom">
+                            <div class="card-body">
+                                <p>Kitchen</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-5">
+                        <div id = "room-card" class="card h-100 rounded-4">
+                            <img src="images/office.webp" alt="Bedroom">
+                            <div class="card-body">
+                                <p>Office</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    <div class="row"> 
+                        <div class="col-md-4 mb-2">
+                            <label for="filterType" class="form-label">Furniture Type</label>
+                            <select class="form-control" id="filterType">
+                                <option value="all">Any Type</option>
+                                <option value="bed">Beds</option>
+                                <option value="sofa">Sofas</option>
+                                <option value="table">Tables</option>
+                                <option value="chair">Chairs</option>
+                                <option value="decor">Decor</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="filterPrice" class="form-label">Price</label>
+                            <select class="form-control" id="filterPrice">
+                                <option value="all">Any Price</option>
+                                <option value="0-2000">Under ₱2,000</option>
+                                <option value="2000-5000">₱2,000 - ₱4,999</option>
+                                <option value="5000-10000">₱5,000 - ₱9,999</option>
+                                <option value="10000-20000">₱10,000 - ₱19,999</option>
+                                <option value="20000-999999">₱20,000 and up</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="filterRoom" class="form-label">Room</label>
+                            <select class="form-control" id="filterRoom">
+                                <option value="all">Any Room</option>
+                                <option value="bedroom">Bedroom</option>
+                                <option value="living-room">Living Room</option>
+                                <option value="kitchen">Kitchen</option>
+                                <option value="office">Office</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4 d-flex align-items-end">
+                            <button id = "resetAll" class="btn">Reset Filters</button>
+                        </div>
+                        <p id="resultCount" class="mt-3"></p>
+                        <p id="noResults" style="display:none;">No products match your filters.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-3 product" type-product = "bed" type-price= "18900" type-room = "bedroom">
+                        <div class="card h-100">
+                            <img src="images/hinoki-low-platform-bed.webp" class="card-img-top">
+                            <div class="card-body">
+                                <h4 class="card-title">Hinoki Low Platform Bed</h4>
+                                <p class="card-text">Dimesions: 160 W × 215 D × 70 H</p>
+                                <p class="card-text">Materials: Kiln-Dried Solid Oak Frame · Birch Slat Base · Natural Oil Finish</p>
+                                <hr>
+                                <div class="row d-flex">
+                                    <div class="col-md-6">
+                                        <p class="fs-6 ">₱18,900</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <div class="col-md-3 product" type-product = "bed" type-price= "24500" type-room = "all">
+                    <div class="card h-100">
+                        <img src="images/walnut-storage-bed.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Walnut Storage Bed</h4>
+                            <p class="card-text">165 W × 215 D × 100 H</p>
+                            <p class="card-text">Materials: Walnut-Veneer Engineered Wood · Solid Rubberwood Legs · Soft-Close Metal Drawer Runners</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱24,500</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "bed" type-price= "15800" type-room = "all">
+                    <div class="card h-100">
+                        <img src="images/classic-upholstered-bed.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Classic Upholstered Bed</h4>
+                            <p class="card-text">Dimesions: 160 W × 212 D × 120 H</p>
+                            <p class="card-text">Materials: Solid Pine Frame · Linen-Look Polyester Fabric · High-Density Foam Padding</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱15,800</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "bed" type-price= "8500" type-room = "all">
+                    <div class="card h-100">
+                        <img src="images/black-iron-platform-bed.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Black Iron Platform Bed</h4>
+                            <p class="card-text">Dimesions: 155 W × 208 D × 90 H</p>
+                            <p class="card-text">Materials: Powder-Coated Steel Frame · Steel Slat Support</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱8,500</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "table" type-price= "3200" type-room = "bedroom">
+                    <div class="card h-100">
+                        <img src="images/marble-top-bedside-table.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Marble-Top Bedside Table</h4>
+                            <p class="card-text">Dimesions: D 40 × 55 H</p>
+                            <p class="card-text">Materials: Marble Top · Brass-Plated Steel Legs</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱3,200</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "chair" type-price= "8200" type-room = "bedroom">
+                    <div class="card h-100">
+                        <img src="images/velvet-reading-armchair.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Velvet Reading Armchair</h4>
+                            <p class="card-text">Dimesions: 72 W × 78 D × 85 H</p>
+                            <p class="card-text">Materials: Polyester Velvet · Solid Beech Legs · High-Resilience Foam Seat</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱8,200</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "decor" type-price= "3900" type-room = "bedroom">
+                    <div class="card h-100">
+                        <img src="images/round-brass-wall-mirror.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Round Brass Wall Mirror</h4>
+                            <p class="card-text">Dimesions: D 80 × 3 D</p>
+                            <p class="card-text">Materials: Brass-Finish Aluminum Frame · Beveled Mirror Glass</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱3,900</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "sofa" type-price= "27800" type-room = "living-room">
+                    <div class="card h-100">
+                        <img src="images/kumo-linen-sofa.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Kumo Linen 3-Seater</h4>
+                            <p class="card-text">Dimesions: 215 W × 90 D × 70 H</p>
+                            <p class="card-text">Materials: Solid Ash Frame · Washed Linen-Blend Upholstery · Foam and Feather Cushions</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱27,800</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 product" type-product = "sofa" type-price= "16900" type-room = "all">
+                    <div class="card h-100">
+                        <img src="images/velvet-loveseat.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Velvet Loveseat</h4>
+                            <p class="card-text">Dimesions: 150 W × 80 D × 78 H</p>
+                            <p class="card-text">Materials: Polyester Velvet · Kiln-Dried Hardwood Frame · Gold-Finish Steel Legs</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱16,900</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "sofa" type-price= "42000" type-room = "all">
+                    <div class="card h-100">
+                        <img src="images/l-shaped-sofa.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">L-Shaped Sectional</h4>
+                            <p class="card-text">Dimesions: 280 W × 180 D × 85 H</p>
+                            <p class="card-text">Materials: Hardwood Frame · Textured Polyester Fabric · High-Density Foam</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱42,000</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product = "table" type-price= "6800" type-room = "living-room">
+                    <div class="card h-100">
+                        <img src="images/sora-round-oak-coffee-table.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">Sora Round Oak Coffee Table</h4>
+                            <p class="card-text">Dimesions: D 90 × 38 H</p>
+                            <p class="card-text">Materials: Solid Oak Top · Solid Oak Legs · Matte Oil Finish</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6 ">₱6,800</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" id = "add" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="bed" type-price="9200" type-room="all">
+                    <div class="card h-100">
+                        <img src="images/daybed.webp" class="card-img-top" alt="Daybed with Trundle">
+                        <div class="card-body">
+                            <h4 class="card-title">Daybed with Trundle</h4>
+                            <p class="card-text">Dimensions: 205 W × 100 D × 90 H</p>
+                            <p class="card-text">Materials: Solid Pine Frame · White Painted Finish · Wood Slats</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱9,200</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="sofa" type-price="38500" type-room="office">
+                    <div class="card h-100">
+                        <img src="images/leather-soda.webp" class="card-img-top" alt="Chesterfield Leather 2-Seater">
+                        <div class="card-body">
+                            <h4 class="card-title">Chesterfield Leather 2-Seater</h4>
+                            <p class="card-text">Dimensions: 160 W × 85 D × 75 H</p>
+                            <p class="card-text">Materials: Top-Grain Leather · Solid Hardwood Frame · High-Density Foam</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱38,500</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="sofa" type-price="13500" type-room="all">
+                    <div class="card h-100">
+                        <img src="images/compact -sofa.webp" class="card-img-top" alt="Compact Sofa Bed">
+                        <div class="card-body">
+                            <h4 class="card-title">Compact Sofa Bed</h4>
+                            <p class="card-text">Dimensions: 160 W × 85 D × 82 H (as a bed: 160 × 100)</p>
+                            <p class="card-text">Materials: Polyester Fabric · Pine Frame · Steel Folding Mechanism</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱13,500</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="table" type-price="21500" type-room="kitchen">
+                    <div class="card h-100">
+                        <img src="images/walnut-dining-table.webp" class="card-img-top" alt="6-Seater Walnut Dining Table">
+                        <div class="card-body">
+                            <h4 class="card-title">6-Seater Walnut Dining Table</h4>
+                            <p class="card-text">Dimensions: 180 W × 90 D × 75 H</p>
+                            <p class="card-text">Materials: Walnut-Veneer Top · Solid Rubberwood Legs · Matte Lacquer Finish</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱21,500</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="table" type-price="5900" type-room="office">
+                    <div class="card h-100">
+                        <img src="images/industrial-study-desk.webp" class="card-img-top" alt="Industrial Study Desk">
+                        <div class="card-body">
+                            <h4 class="card-title">Industrial Study Desk</h4>
+                            <p class="card-text">Dimensions: 120 W × 60 D × 75 H</p>
+                            <p class="card-text">Materials: Oak-Laminate Engineered Wood Top · Powder-Coated Steel Frame</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱5,900</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="table" type-price="8900" type-room="all">
+                    <div class="card h-100">
+                        <img src="images/kitchen-table.webp" class="card-img-top" alt="Kitchen Island Cart">
+                        <div class="card-body">
+                            <h4 class="card-title">Kitchen Island Cart</h4>
+                            <p class="card-text">Dimensions: 90 W × 50 D × 90 H</p>
+                            <p class="card-text">Materials: Solid Rubberwood Butcher-Block Top · Powder-Coated Steel Frame · Locking Casters</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱8,900</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="chair" type-price="5400" type-room="living-room">
+                    <div class="card h-100">
+                        <img src="images/ren-rattan-lounge-chair.webp" class="card-img-top" alt="Ren Rattan Lounge Chair">
+                        <div class="card-body">
+                            <h4 class="card-title">Ren Rattan Lounge Chair</h4>
+                            <p class="card-text">Dimensions: 68 W × 75 D × 80 H</p>
+                            <p class="card-text">Materials: Solid Mahogany Frame · Natural Rattan Webbing · Linen Seat Cushion</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱5,400</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="chair" type-price="6900" type-room="office">
+                    <div class="card h-100">
+                        <img src="images/office-chair.webp" class="card-img-top" alt="Ergonomic Office Chair">
+                        <div class="card-body">
+                            <h4 class="card-title">Ergonomic Office Chair</h4>
+                            <p class="card-text">Dimensions: 65 W × 65 D × 110-120 H (adjustable)</p>
+                            <p class="card-text">Materials: Breathable Mesh Back · Molded Foam Seat · Nylon Base · Gas-Lift Cylinder</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱6,900</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="chair" type-price="3800" type-room="kitchen">
+                    <div class="card h-100">
+                        <img src="images/wooden-dining-chair.webp" class="card-img-top" alt="Wooden Dining Chair, set of 2">
+                        <div class="card-body">
+                            <h4 class="card-title">Wooden Dining Chair (Set of 2)</h4>
+                            <p class="card-text">Dimensions: 45 W × 50 D × 85 H (each)</p>
+                            <p class="card-text">Materials: Solid Rubberwood Frame · Slatted Back · Oak-Stain Finish</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱3,800</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="chair" type-price="1600" type-room="kitchen">
+                    <div class="card h-100">
+                        <img src="images/folding-bar-stool.webp" class="card-img-top" alt="Folding Bar Stool">
+                        <div class="card-body">
+                            <h4 class="card-title">Folding Bar Stool</h4>
+                            <p class="card-text">Dimensions: 38 W × 38 D × 65 H</p>
+                            <p class="card-text">Materials: Powder-Coated Steel Frame · Rubberwood Seat · Rubber Foot Caps</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱1,600</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="decor" type-price="1450" type-room="all">
+                    <div class="card h-100">
+                        <img src="images/wabi-ceramic-vase-set.webp" class="card-img-top" alt="Wabi Ceramic Vase Set">
+                        <div class="card-body">
+                            <h4 class="card-title">Wabi Ceramic Vase Set (3 pcs)</h4>
+                            <p class="card-text">Dimensions: Heights 14 / 20 / 26</p>
+                            <p class="card-text">Materials: Matte-Glazed Stoneware</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱1,450</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="decor" type-price="4800" type-room="living-room">
+                    <div class="card h-100">
+                        <img src="images/woven-jute-area-rug.webp" class="card-img-top" alt="Woven Jute Area Rug">
+                        <div class="card-body">
+                            <h4 class="card-title">Woven Jute Area Rug</h4>
+                            <p class="card-text">Dimensions: Diameter 180 × 1 thick</p>
+                            <p class="card-text">Materials: Hand-Woven Natural Jute · Cotton Backing</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱4,800</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="decor" type-price="2700" type-room="kitchen">
+                    <div class="card h-100">
+                        <img src="images/pendant-light.webp" class="card-img-top" alt="Woven Pendant Light">
+                        <div class="card-body">
+                            <h4 class="card-title">Woven Pendant Light</h4>
+                            <p class="card-text">Dimensions: Diameter 45 × 30 H</p>
+                            <p class="card-text">Materials: Hand-Woven Rattan Shade · Fabric Cord (1.5 m) · E27 Socket (bulb not included)</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱2,700</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 product" type-product="decor" type-price="1900" type-room="office">
+                    <div class="card h-100">
+                        <img src="images/ceramic-desk-lamp.webp" class="card-img-top" alt="Ceramic Desk Lamp">
+                        <div class="card-body">
+                            <h4 class="card-title">Ceramic Desk Lamp</h4>
+                            <p class="card-text">Dimensions: Diameter 20 × 45 H</p>
+                            <p class="card-text">Materials: Glazed Ceramic Base · Linen Shade · E27 Socket (bulb not included)</p>
+                            <hr>
+                            <div class="row d-flex">
+                                <div class="col-md-6">
+                                    <p class="fs-6">₱1,900</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <a href="#" class="btn-solid theme-primary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="p-2">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6">
+                        <p class="serif fw-bold fs-5">HAVEN</p>
+                    </div>
+                    <div class="nav-footer col-6 d-flex justify-content-between">
+                        <a href="index.html" class="fw-lighter">Home</a>
+                        <a href="product.html" class="fw-lighter">Products</a>
+                        <a href="budget.html" class="fw-lighter">Budget</a>
+                        <a href="contact.html" class="fw-lighter">Contact</a>
+                    </div>
+                </div>
+
+                <p>Architectural Furniture & Home Decor Showroom</p>
+
+                <hr>
+
+                <div class="d-flex justify-content-between align-items-center gap-5">
+                    <p>© 2026 HAVEN Architectural Furniture & Home Decor Showroom. All rights reserved.</p>
+                    <p>Made by the finest craftsmen in the Philippines</p>
+                </div>
+            </div>
+        </footer>
+
+    
+<script>
+    const filterType  = document.getElementById("filterType");
+    const filterPrice = document.getElementById("filterPrice");
+    const filterRoom = document.getElementById("filterRoom");
+    const resetBtn    = document.getElementById("resetAll");
+    const products    = document.querySelectorAll(".product");
+    const resultCount = document.getElementById("resultCount");
+    const noResults   = document.getElementById("noResults");
+
+    function applyFilters() {
+        const selectedType  = filterType.value;
+        const selectedPrice = filterPrice.value;
+        const selectedRoom = filterRoom.value;
+        let visible = 0;
+
+        products.forEach(function (product) {
+            const type  = product.getAttribute("type-product");
+            const price = Number(product.getAttribute("type-price"));
+            const room = product.getAttribute("type-room");
+
+            const typeMatch = (selectedType === "all") || (type === selectedType);
+            const roomMatch = (selectedRoom === "all") || (room === selectedRoom);
+
+            let priceMatch = true;
+
+            if (selectedPrice !== "all") {
+                const range = selectedPrice.split("-");
+                const min = Number(range[0]);
+                const max = Number(range[1]);
+                priceMatch = (price >= min && price < max);
+            }
+
+            if (typeMatch && priceMatch && roomMatch) {
+                product.style.display = "";
+                visible++;
+            } else {
+                product.style.display = "none";
+            }
+        });
+
+        resultCount.textContent = "Showing " + visible + " of " + products.length + " products";
+        noResults.style.display = (visible === 0) ? "block" : "none";
+    }
+
+    filterType.addEventListener("change", applyFilters);
+    filterPrice.addEventListener("change", applyFilters);
+    filterRoom.addEventListener("change", applyFilters);
+
+    resetBtn.addEventListener("click", function () {
+        filterType.value = "all";
+        filterPrice.value = "all";
+        filterRoom.value = "all";
+        applyFilters();
+    });
+
+    applyFilters();
+
+    document.querySelectorAll(".product a").forEach(function(button) {
+
+        if (button.textContent.trim() !== "Add to Cart") {
+            return;
+        }
+
+        button.addEventListener("click", function(event) {
+            event.preventDefault();
+
+            const product = button.closest(".product");
+            const name = product.querySelector(".card-title").textContent;
+            const price = Number(product.getAttribute("type-price"));
+
+            let cart = JSON.parse(localStorage.getItem("havenCart")) || [];
+
+            const existing = cart.find(item => item.name === name);
+
+            if (existing) {
+                existing.quantity++;
+            } else {
+                cart.push({
+                    name: name,
+                    price: price,
+                    quantity: 1
+                });
+            }
+
+            localStorage.setItem("havenCart", JSON.stringify(cart));
+
+            alert(name + " added to cart!");
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
